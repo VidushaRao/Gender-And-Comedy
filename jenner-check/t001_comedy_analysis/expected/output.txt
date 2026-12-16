@@ -1,0 +1,1178 @@
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     1
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : user_rating
+
+                              N
+      timezone    Gender    Obs     N            Mean          Median         Minimum         Maximum         Std Dev
+  -------------------------------------------------------------------------------------------------------------------
+             1    F          22    22       6.0045455       6.3000000       3.0000000       7.8000000       1.1934254
+
+                  M          26    26       7.0807692       7.1000000       5.1000000       8.5000000       0.9996076
+
+             2    F          17    17       6.3117647       6.5000000       3.9000000       7.4000000       0.8845072
+
+                  M          23    23       6.3913043       6.4000000       4.8000000       8.1000000       0.7792263
+  -------------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     2
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : user_rating
+
+                      N
+          Gender    Obs     N            Mean          Median         Minimum         Maximum         Std Dev
+          ---------------------------------------------------------------------------------------------------
+          F          39    39       6.1384615       6.3000000       3.0000000       7.8000000       1.0678595
+
+          M          49    49       6.7571429       6.7000000       4.8000000       8.5000000       0.9589491
+          ---------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Gender           2  F M     
+
+                                         Number of Observations Read        88
+                                         Number of Observations Used        88
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     4
+
+                                                   The GLM Procedure
+                                            Dependent Variable: user_rating                    
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   8.31212413   8.31212413      8.17    0.0053
+                        Error                  86  87.47230769   1.01711986                    
+                        Corrected Total        87  95.78443182                                 
+
+                                    R-Square  Coeff Var  Root MSE  user_rating Mean
+                                    --------  ---------  --------  ----------------
+                                    0.086779   15.55654  1.008524          6.482955
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Gender           1  8.31212413   8.31212413      8.17    0.0053
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Gender           1   8.31212413   8.31212413      8.17    0.0053
+
+                                                Means for Effect: Gender       
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         F          6.13846   1.06786        39
+                                         M          6.75714   0.95895        49
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          0.4306    0.5134
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     5
+
+                        Gender=F
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          39    Sum Weights                 39
+                            Mean               6.13846154    Sum Observations         239.4
+                            Std Deviation      1.06785949    Variance            1.14032389
+                            Skewness           -1.0331493    Kurtosis            1.03168934
+                            Uncorrected SS        1512.88    Corrected SS        43.3323077
+                            Coeff Variation    17.3962072    Std Error Mean      0.17099437
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.138462     Std Deviation            1.06786
+                                 Median   6.300000     Variance                 1.14032
+                                 Mode     6.200000     Range                    4.80000
+                                                       Interquartile Range      1.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  35.89862    Pr > |t|    <.0001
+                                    Sign           M      19.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       390    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           7.8
+                                                 99%                7.8
+                                                 95%                7.7
+                                                 90%                7.2
+                                                 75% Q3             6.8
+                                                 50% Median         6.3
+                                                 25% Q1             5.3
+                                                 10%                4.7
+                                                 5%                 3.9
+                                                 1%                 3.0
+                                                 0% Min             3.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.0        4          7.2       10
+                                            3.9       28          7.2       36
+                                            3.9       21          7.4       27
+                                            4.7       11          7.7        2
+                                            4.9       20          7.8        9
+
+
+                        Gender=M
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          49    Sum Weights                 49
+                            Mean               6.75714286    Sum Observations         331.1
+                            Std Deviation      0.95894908    Variance            0.91958333
+                            Skewness           0.04477795    Kurtosis            -0.4354594
+                            Uncorrected SS        2281.43    Corrected SS             44.14
+                            Coeff Variation    14.1916354    Std Error Mean      0.13699273
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.757143     Std Deviation            0.95895
+                                 Median   6.700000     Variance                 0.91958
+                                 Mode     6.400000     Range                    3.70000
+                                                       Interquartile Range      0.90000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 5.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  49.32483    Pr > |t|    <.0001
+                                    Sign           M      24.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     612.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           8.5
+                                                 99%                8.5
+                                                 95%                8.4
+                                                 90%                8.3
+                                                 75% Q3             7.2
+                                                 50% Median         6.7
+                                                 25% Q1             6.3
+                                                 10%                5.4
+                                                 5%                 5.1
+                                                 1%                 4.8
+                                                 0% Min             4.8
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            4.8       46          8.3       10
+                                            4.9       43          8.3       20
+                                            5.1        7          8.4       11
+                                            5.3       45          8.5        5
+                                            5.4       15          8.5       13
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Gender           2  F M     
+                                              timezone         2  1 2     
+
+                                         Number of Observations Read        88
+                                         Number of Observations Used        88
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     8
+
+                                                   The GLM Procedure
+                                            Dependent Variable: user_rating                    
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  15.01859382   5.00619794      5.21    0.0024
+                        Error                  84  80.76583800   0.96149807                    
+                        Corrected Total        87  95.78443182                                 
+
+                                    R-Square  Coeff Var  Root MSE  user_rating Mean
+                                    --------  ---------  --------  ----------------
+                                    0.156796   15.12520  0.980560          6.482955
+
+                         Source                 DF   Type I SS  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Gender                  1  8.31212413   8.31212413      8.64    0.0042
+                         timezone                1  1.37196962   1.37196962      1.43    0.2356
+                         Gender*timezone         1  5.33450007   5.33450007      5.55    0.0208
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Gender                  1   7.17325920   7.17325920      7.46    0.0077
+                        timezone                1   0.78462781   0.78462781      0.82    0.3689
+                        Gender*timezone         1   5.33450007   5.33450007      5.55    0.0208
+
+                                                Means for Effect: Gender       
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         F          6.13846   1.06786        39
+                                         M          6.75714   0.95895        49
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026     9
+
+                                                   The GLM Procedure
+                                                  Least Squares Means           
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=LSMean2
+                                                 user_rating                    
+                                       Gender         LSMEAN            Pr > |t|
+                                       --------  -----------  ------------------
+                                       F           6.1581551              0.0077
+                                       M           6.7360368                    
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    10
+
+                                                   The GLM Procedure
+                                                  Least Squares Means           
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=LSMean2
+                                                 user_rating                    
+                                       timezone       LSMEAN            Pr > |t|
+                                       --------  -----------  ------------------
+                                       1           6.5426573              0.3689
+                                       2           6.3515345                    
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    11
+
+                        Gender=F
+
+                        timezone=1
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          22    Sum Weights                 22
+                            Mean               6.00454545    Sum Observations         132.1
+                            Std Deviation      1.19342535    Variance            1.42426407
+                            Skewness            -0.803359    Kurtosis            0.59119442
+                            Uncorrected SS         823.11    Corrected SS        29.9095455
+                            Coeff Variation    19.8753654    Std Error Mean      0.25443914
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.004545     Std Deviation            1.19343
+                                 Median   6.300000     Variance                 1.42426
+                                 Mode     6.300000     Range                    4.80000
+                                                       Interquartile Range      1.60000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.59914    Pr > |t|    <.0001
+                                    Sign           M        11    Pr >= |M|   <.0001
+                                    Signed Rank    S     126.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           7.8
+                                                 99%                7.8
+                                                 95%                7.7
+                                                 90%                7.2
+                                                 75% Q3             6.8
+                                                 50% Median         6.3
+                                                 25% Q1             5.2
+                                                 10%                4.7
+                                                 5%                 3.9
+                                                 1%                 3.0
+                                                 0% Min             3.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.0        4          6.8        7
+                                            3.9       21          7.1       22
+                                            4.7       11          7.2       10
+                                            4.9       20          7.7        2
+                                            5.1       13          7.8        9
+
+
+                        Gender=F
+
+                        timezone=2
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    12
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          17    Sum Weights                 17
+                            Mean               6.31176471    Sum Observations         107.3
+                            Std Deviation      0.88450717    Variance            0.78235294
+                            Skewness           -1.4139942    Kurtosis            2.37860442
+                            Uncorrected SS         689.77    Corrected SS        12.5176471
+                            Coeff Variation    14.0136272    Std Error Mean       0.2145245
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.311765     Std Deviation            0.88451
+                                 Median   6.500000     Variance                 0.78235
+                                 Mode     6.200000     Range                    3.50000
+                                                       Interquartile Range      0.80000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  29.42212    Pr > |t|    <.0001
+                                    Sign           M       8.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      76.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           7.4
+                                                 99%                7.4
+                                                 95%                7.4
+                                                 90%                7.2
+                                                 75% Q3             7.0
+                                                 50% Median         6.5
+                                                 25% Q1             6.2
+                                                 10%                5.1
+                                                 5%                 3.9
+                                                 1%                 3.9
+                                                 0% Min             3.9
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.9        6          7.0        1
+                                            5.1        7          7.1        2
+                                            5.2       12          7.1        4
+                                            6.2       16          7.2       14
+                                            6.2       13          7.4        5
+
+
+                        Gender=M
+
+                        timezone=1
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    13
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          26    Sum Weights                 26
+                            Mean               7.08076923    Sum Observations         184.1
+                            Std Deviation      0.99960762    Variance            0.99921538
+                            Skewness           -0.2245419    Kurtosis            -0.7665055
+                            Uncorrected SS        1328.55    Corrected SS        24.9803846
+                            Coeff Variation    14.1172178    Std Error Mean      0.19603918
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     7.080769     Std Deviation            0.99961
+                                 Median   7.100000     Variance                 0.99922
+                                 Mode     7.100000     Range                    3.40000
+                                                       Interquartile Range      1.80000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  36.11915    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           8.5
+                                                 99%                8.5
+                                                 95%                8.5
+                                                 90%                8.4
+                                                 75% Q3             8.2
+                                                 50% Median         7.1
+                                                 25% Q1             6.4
+                                                 10%                5.6
+                                                 5%                 5.4
+                                                 1%                 5.1
+                                                 0% Min             5.1
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            5.1        7          8.3       10
+                                            5.4       15          8.3       20
+                                            5.6        3          8.4       11
+                                            5.7       19          8.5        5
+                                            6.3        4          8.5       13
+
+
+                        Gender=M
+
+                        timezone=2
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    14
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          23    Sum Weights                 23
+                            Mean               6.39130435    Sum Observations           147
+                            Std Deviation      0.77922633    Variance            0.60719368
+                            Skewness           -0.2476343    Kurtosis            0.33879971
+                            Uncorrected SS         952.88    Corrected SS        13.3582609
+                            Coeff Variation    12.1919766    Std Error Mean      0.16247992
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.391304     Std Deviation            0.77923
+                                 Median   6.400000     Variance                 0.60719
+                                 Mode     6.400000     Range                    3.30000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.33596    Pr > |t|    <.0001
+                                    Sign           M      11.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       138    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           8.1
+                                                 99%                8.1
+                                                 95%                7.2
+                                                 90%                7.2
+                                                 75% Q3             7.0
+                                                 50% Median         6.4
+                                                 25% Q1             6.0
+                                                 10%                5.3
+                                                 5%                 4.9
+                                                 1%                 4.8
+                                                 0% Min             4.8
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            4.8       20          7.1        2
+                                            4.9       17          7.1       15
+                                            5.3       19          7.2       12
+                                            5.6       16          7.2       21
+                                            5.8       11          8.1        6
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    15
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : user_rating
+
+                         N
+           timezone    Obs     N            Mean          Median         Minimum         Maximum         Std Dev
+       ---------------------------------------------------------------------------------------------------------
+                  1     48    48       6.5875000       6.6500000       3.0000000       8.5000000       1.2089427
+
+                  2     40    40       6.3575000       6.4500000       3.9000000       8.1000000       0.8155186
+       ---------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    16
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : user_rating
+
+                         N
+           timezone    Obs     N            Mean          Median         Minimum         Maximum         Std Dev
+       ---------------------------------------------------------------------------------------------------------
+                  1     48    48       6.5875000       6.6500000       3.0000000       8.5000000       1.2089427
+
+                  2     40    40       6.3575000       6.4500000       3.9000000       8.1000000       0.8155186
+       ---------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    17
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              timezone         2  1 2     
+
+                                         Number of Observations Read        88
+                                         Number of Observations Used        88
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    18
+
+                                                   The GLM Procedure
+                                            Dependent Variable: user_rating                    
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   1.15418182   1.15418182      1.05    0.3086
+                        Error                  86  94.63025000   1.10035174                    
+                        Corrected Total        87  95.78443182                                 
+
+                                    R-Square  Coeff Var  Root MSE  user_rating Mean
+                                    --------  ---------  --------  ----------------
+                                    0.012050   16.18053  1.048977          6.482955
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            timezone         1  1.15418182   1.15418182      1.05    0.3086
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            timezone         1   1.15418182   1.15418182      1.05    0.3086
+
+                                               Means for Effect: timezone      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         1          6.58750   1.20894        48
+                                         2          6.35750   0.81552        40
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          4.0278    0.0479
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    19
+
+                                                   The GLM Procedure
+                                                  Least Squares Means           
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=LSMean2
+                                                 user_rating                    
+                                       timezone       LSMEAN            Pr > |t|
+                                       --------  -----------  ------------------
+                                       1           6.5875000              0.3086
+                                       2           6.3575000                    
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    20
+
+                        timezone=1
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          48    Sum Weights                 48
+                            Mean                   6.5875    Sum Observations         316.2
+                            Std Deviation      1.20894274    Variance            1.46154255
+                            Skewness           -0.6009159    Kurtosis            0.57888185
+                            Uncorrected SS        2151.66    Corrected SS           68.6925
+                            Coeff Variation     18.352072    Std Error Mean      0.17449585
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.587500     Std Deviation            1.20894
+                                 Median   6.650000     Variance                 1.46154
+                                 Mode     7.100000     Range                    5.50000
+                                                       Interquartile Range      1.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  37.75161    Pr > |t|    <.0001
+                                    Sign           M        24    Pr >= |M|   <.0001
+                                    Signed Rank    S       588    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          8.50
+                                                 99%               8.50
+                                                 95%               8.40
+                                                 90%               8.30
+                                                 75% Q3            7.35
+                                                 50% Median        6.65
+                                                 25% Q1            5.85
+                                                 10%               5.10
+                                                 5%                4.70
+                                                 1%                3.00
+                                                 0% Min            3.00
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.0        7          8.3       20
+                                            3.9       44          8.3       38
+                                            4.7       22          8.4       21
+                                            4.9       42          8.5       10
+                                            5.1       26          8.5       24
+
+
+                        timezone=2
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    21
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  user_rating
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                   6.3575    Sum Observations         254.3
+                            Std Deviation      0.81551855    Variance            0.66507051
+                            Skewness           -0.8226325    Kurtosis            1.24776088
+                            Uncorrected SS        1642.65    Corrected SS          25.93775
+                            Coeff Variation    12.8276611    Std Error Mean      0.12894481
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.357500     Std Deviation            0.81552
+                                 Median   6.450000     Variance                 0.66507
+                                 Mode     6.200000     Range                    4.20000
+                                                       Interquartile Range      0.95000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 4.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  49.30404    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          8.10
+                                                 99%               8.10
+                                                 95%               7.30
+                                                 90%               7.20
+                                                 75% Q3            7.00
+                                                 50% Median        6.45
+                                                 25% Q1            6.05
+                                                 10%               5.15
+                                                 5%                4.85
+                                                 1%                3.90
+                                                 0% Min            3.90
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.9       12          7.2       20
+                                            4.8       34          7.2       32
+                                            4.9       28          7.2       35
+                                            5.1       13          7.4       11
+                                            5.2       30          8.1        9
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    22
+
+                                                 The NPAR1WAY Procedure
+                                     Analysis of Variance for Variable user_rating
+                                     Classified by Variable Gender
+
+                                     Gender           N      Mean
+                                     --------  --------  --------
+                                     F               39  6.138462
+                                     M               49  6.757143
+
+                                                 Analysis of Variance                        
+
+                          Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+                          --------  --------  --------------  -----------  --------  --------
+                          Among            1        8.312124     8.312124    8.1722    0.0053
+                          Within          86       87.472308     1.017120                    
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    23
+
+                                                 The NPAR1WAY Procedure
+                                  Wilcoxon Scores (Rank Sums) for Variable user_rating               
+                                             Classified by Variable Gender                           
+
+                   Gender           N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   F               39      1452.0000          1735.5000          118.9282     37.2308
+                   M               49      2464.0000          2180.5000          118.9282     50.2857
+
+                                           Average scores were used for ties.
+
+                                               Wilcoxon Two-Sample Test           
+
+                                     Statistic                               Value
+                                     ----------------------------------  ---------
+                                     Statistic (S)                       1452.0000
+                                     Z                                     -2.3796
+                                     One-Sided Pr < Z                       0.0087
+                                     Two-Sided Pr > |Z|                     0.0173
+                                     t Approximation One-Sided Pr < Z       0.0098
+                                     t Approximation Two-Sided Pr > |Z|     0.0195
+
+                                       Z includes a continuity correction of 0.5.
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         5.6825
+                                               DF                      1
+                                               Pr > Chi-Square    0.0171
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    24
+
+                                                 The NPAR1WAY Procedure
+                         Median Scores (Number of Points Above Median) for Variable user_rating      
+                                             Classified by Variable Gender                           
+
+                   Gender           N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   F               39        15.6000            19.5000            2.3004      0.4000
+                   M               49        28.4000            24.5000            2.3004      0.5796
+
+                                           Average scores were used for ties.
+
+                                                 Median Two-Sample Test   
+
+                                              Statistic              Value
+                                              ------------------  --------
+                                              Statistic (S)        15.6000
+                                              Z                    -1.6954
+                                              One-Sided Pr < Z      0.0450
+                                              Two-Sided Pr > |Z|    0.0900
+
+                                                Median One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         2.8743
+                                               DF                      1
+                                               Pr > Chi-Square    0.0900
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    25
+
+                                                 The NPAR1WAY Procedure
+                                Van der Waerden Scores (Normal) for Variable user_rating             
+                                             Classified by Variable Gender                           
+
+                   Gender           N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   F               39       -11.8245             0.0000            4.4774     -0.3032
+                   M               49        11.8245             0.0000            4.4774      0.2413
+
+                                           Average scores were used for ties.
+
+                                            Van der Waerden Two-Sample Test
+
+                                            Statistic              Value
+                                            ------------------  --------
+                                            Statistic (S)       -11.8245
+                                            Z                    -2.6409
+                                            One-Sided Pr < Z      0.0041
+                                            Two-Sided Pr > |Z|    0.0083
+
+                                            Van der Waerden One-Way Analysis
+
+                                            Statistic           Value
+                                            ---------------  --------
+                                            Chi-Square         6.9746
+                                            DF                      1
+                                            Pr > Chi-Square    0.0083
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    26
+
+                                                 The NPAR1WAY Procedure
+                                  Savage Scores (Exponential) for Variable user_rating               
+                                             Classified by Variable Gender                           
+
+                   Gender           N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   F               39       -11.6469             0.0000            4.5314     -0.2986
+                   M               49        11.6469             0.0000            4.5314      0.2377
+
+                                           Average scores were used for ties.
+
+                                                 Savage Two-Sample Test   
+
+                                              Statistic              Value
+                                              ------------------  --------
+                                              Statistic (S)       -11.6469
+                                              Z                    -2.5703
+                                              One-Sided Pr < Z      0.0051
+                                              Two-Sided Pr > |Z|    0.0102
+
+                                                Savage One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         6.6064
+                                               DF                      1
+                                               Pr > Chi-Square    0.0102
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    27
+
+                                                 The NPAR1WAY Procedure
+                                    Kolmogorov-Smirnov Test for Variable user_rating         
+                                             Classified by Variable Gender                   
+
+                           Gender           N  EDF at Maximum  Deviation from Mean at Maximum
+                           --------  --------  --------------  ------------------------------
+                           F               39        0.512821                        0.789723
+                           M               49        0.285714                       -0.704545
+                           Total           88        0.386364                                
+
+                                      Maximum Deviation Occurred at Observation 8
+                                      Value of user_rating at Maximum = 6.3
+
+                                    Kolmogorov-Smirnov Two-Sample Test (Asymptotic)
+
+                                    Statistic     Value
+                                    ---------  --------
+                                    KS         0.112818
+                                    D          0.227106
+                                    KSa        1.058323
+                                    Pr > KSa     0.2126
+
+                                     Cramer-von Mises Test for Variable user_rating
+                                             Classified by Variable Gender         
+
+                                     Gender           N  Summed Deviation from Mean
+                                     --------  --------  --------------------------
+                                     F               39                    0.299266
+                                     M               49                    0.238191
+
+                                        Cramer-von Mises Statistics (Asymptotic)
+
+                                        Statistic     Value
+                                        ---------  --------
+                                        CM         0.006107
+                                        CMa        0.537457
+
+                                         Kuiper Test for Variable user_rating  
+                                             Classified by Variable Gender     
+
+                                        Gender           N  Deviation from Mean
+                                        --------  --------  -------------------
+                                        F               39             0.227106
+                                        M               49             0.000000
+
+                                          Kuiper Two-Sample Test (Asymptotic)
+
+                                          Statistic     Value
+                                          ---------  --------
+                                          K          0.227106
+                                          Ka         1.058323
+                                          Pr > Ka      0.7453
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    28
+
+                                                 The NPAR1WAY Procedure
+                                     Analysis of Variance for Variable user_rating
+                                     Classified by Variable timezone
+
+                                     timezone         N      Mean
+                                     --------  --------  --------
+                                     1               48  6.587500
+                                     2               40  6.357500
+
+                                                 Analysis of Variance                        
+
+                          Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+                          --------  --------  --------------  -----------  --------  --------
+                          Among            1        1.154182     1.154182    1.0489    0.3086
+                          Within          86       94.630250     1.100352                    
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    29
+
+                                                 The NPAR1WAY Procedure
+                                  Wilcoxon Scores (Rank Sums) for Variable user_rating               
+                                            Classified by Variable timezone                          
+
+                   timezone         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   1               48      2290.5000          2136.0000          119.2079     47.7188
+                   2               40      1625.5000          1780.0000          119.2079     40.6375
+
+                                           Average scores were used for ties.
+
+                                               Wilcoxon Two-Sample Test           
+
+                                     Statistic                               Value
+                                     ----------------------------------  ---------
+                                     Statistic (S)                       1625.5000
+                                     Z                                     -1.2919
+                                     One-Sided Pr < Z                       0.0982
+                                     Two-Sided Pr > |Z|                     0.1964
+                                     t Approximation One-Sided Pr < Z       0.0999
+                                     t Approximation Two-Sided Pr > |Z|     0.1998
+
+                                       Z includes a continuity correction of 0.5.
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         1.6798
+                                               DF                      1
+                                               Pr > Chi-Square    0.1950
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    30
+
+                                                 The NPAR1WAY Procedure
+                         Median Scores (Number of Points Above Median) for Variable user_rating      
+                                            Classified by Variable timezone                          
+
+                   timezone         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   1               48        27.2000            24.0000            2.3058      0.5667
+                   2               40        16.8000            20.0000            2.3058      0.4200
+
+                                           Average scores were used for ties.
+
+                                                 Median Two-Sample Test   
+
+                                              Statistic              Value
+                                              ------------------  --------
+                                              Statistic (S)        16.8000
+                                              Z                    -1.3878
+                                              One-Sided Pr < Z      0.0826
+                                              Two-Sided Pr > |Z|    0.1652
+
+                                                Median One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         1.9260
+                                               DF                      1
+                                               Pr > Chi-Square    0.1652
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    31
+
+                                                 The NPAR1WAY Procedure
+                                Van der Waerden Scores (Normal) for Variable user_rating             
+                                            Classified by Variable timezone                          
+
+                   timezone         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   1               48         6.0152             0.0000            4.4879      0.1253
+                   2               40        -6.0152             0.0000            4.4879     -0.1504
+
+                                           Average scores were used for ties.
+
+                                            Van der Waerden Two-Sample Test
+
+                                            Statistic              Value
+                                            ------------------  --------
+                                            Statistic (S)        -6.0152
+                                            Z                    -1.3403
+                                            One-Sided Pr < Z      0.0901
+                                            Two-Sided Pr > |Z|    0.1801
+
+                                            Van der Waerden One-Way Analysis
+
+                                            Statistic           Value
+                                            ---------------  --------
+                                            Chi-Square         1.7964
+                                            DF                      1
+                                            Pr > Chi-Square    0.1801
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    32
+
+                                                 The NPAR1WAY Procedure
+                                  Savage Scores (Exponential) for Variable user_rating               
+                                            Classified by Variable timezone                          
+
+                   timezone         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   1               48         9.8874             0.0000            4.5420      0.2060
+                   2               40        -9.8874             0.0000            4.5420     -0.2472
+
+                                           Average scores were used for ties.
+
+                                                 Savage Two-Sample Test   
+
+                                              Statistic              Value
+                                              ------------------  --------
+                                              Statistic (S)        -9.8874
+                                              Z                    -2.1769
+                                              One-Sided Pr < Z      0.0147
+                                              Two-Sided Pr > |Z|    0.0295
+
+                                                Savage One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         4.7388
+                                               DF                      1
+                                               Pr > Chi-Square    0.0295
+
+                                                   The Jenner System            13:48 Wednesday, December 16, 2026    33
+
+                                                 The NPAR1WAY Procedure
+                                    Kolmogorov-Smirnov Test for Variable user_rating         
+                                            Classified by Variable timezone                  
+
+                           timezone         N  EDF at Maximum  Deviation from Mean at Maximum
+                           --------  --------  --------------  ------------------------------
+                           1               48        0.729167                       -0.695445
+                           2               40        0.950000                        0.761821
+                           Total           88        0.829545                                
+
+                                      Maximum Deviation Occurred at Observation 18
+                                      Value of user_rating at Maximum = 7.2
+
+                                    Kolmogorov-Smirnov Two-Sample Test (Asymptotic)
+
+                                    Statistic     Value
+                                    ---------  --------
+                                    KS         0.109959
+                                    D          0.220833
+                                    KSa        1.031511
+                                    Pr > KSa     0.2377
+
+                                     Cramer-von Mises Test for Variable user_rating
+                                            Classified by Variable timezone        
+
+                                     timezone         N  Summed Deviation from Mean
+                                     --------  --------  --------------------------
+                                     1               48                    0.143204
+                                     2               40                    0.171844
+
+                                        Cramer-von Mises Statistics (Asymptotic)
+
+                                        Statistic     Value
+                                        ---------  --------
+                                        CM         0.003580
+                                        CMa        0.315048
+
+                                         Kuiper Test for Variable user_rating  
+                                            Classified by Variable timezone    
+
+                                        timezone         N  Deviation from Mean
+                                        --------  --------  -------------------
+                                        1               48             0.070833
+                                        2               40             0.220833
+
+                                          Kuiper Two-Sample Test (Asymptotic)
+
+                                          Statistic     Value
+                                          ---------  --------
+                                          K          0.291667
+                                          Ka         1.362373
+                                          Pr > Ka      0.3139
+
