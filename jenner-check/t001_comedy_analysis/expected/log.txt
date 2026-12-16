@@ -1,0 +1,261 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          libname c ".";
+NOTE: Libref C was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_7a14784c616d4efd91a385e19f37cb49
+4
+5          /* ccp_updated.csv read from an inline sample of its rows */
+6          data c.ccp;
+7          	infile datalines;
+8          	input id $ episode_number_overall season episode_number_in_season performer_name :$40. Gender :$1. original_air_date :mmddyy10. user_rating user_votes;
+9          	format original_air_date mmddyy10.;
+10         	datalines;
+99         ;
+100        run;
+
+NOTE: The data set C.CCP has 88 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        /* keep only necessary vars */
+103        /* create new vars for other analysis */
+104        data c.ccp;
+105        	set c.ccp;
+106        	drop id;
+107        	year = year(original_air_date);
+108        	if original_air_date < '31dec2005'd then timezone = 1;
+109        	else  timezone = 2;
+110        run;
+
+NOTE: There were 88 observations read from the data set C.CCP.
+NOTE: The data set C.CCP has 88 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+111
+112        /* order and output series data */
+113        proc sort data=c.ccp;
+114        	by episode_number_overall;
+115        run;
+NOTE: There were 88 observations read from the data set C.CCP.
+NOTE: The data set C.CCP has 88 observations and 10 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116
+117        proc means data=c.ccp n mean median min max std;
+118        	class timezone gender;
+119        	var user_rating;
+120        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+121
+122        proc sgplot data=c.ccp;
+123        	scatter x=episode_number_overall y=user_rating;
+124        	series x=episode_number_overall y=user_rating;
+125        run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.17 seconds
+      cpu time            0.15 seconds
+      
+
+126
+127        /* very slight downward trend of user ratings */
+128
+129        /* comparisons by gender */
+130        /* difference in ratings based on gender present. potentially significant difference */
+131
+132        proc means data=c.ccp n mean median min max std;
+133        	class gender;
+134        	var user_rating;
+135        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+136
+137        /* ASSUMPTIONS */
+138
+139        * 1) assume independence for data points;
+140        * 2) Insignificant evidence for difference in variance;
+141        * 3) slight kurtosis and skewness present in distributions,
+142        	but M sample size is large enough;
+143
+144        proc glm data=c.ccp plots=diagnostics;
+145        	class gender;
+146        	model user_rating = gender;
+147        	means gender / hovtest = levene;
+148        run;
+149
+150        proc univariate data=c.ccp;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+151        	class gender;
+152        	var user_rating;
+153        	histogram user_rating;
+154        run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+
+155
+156        *Gender and timezone interaction;
+157
+158        proc glm data=c.ccp plots=diagnostics;
+159        	class gender timezone;
+160        	model user_rating = gender|timezone;
+161        	means gender / hovtest = levene;
+162        	lsmeans gender timezone / pdiff=all adjust=tukey;
+163        run;
+164
+165        proc univariate data=c.ccp;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.37 seconds
+      cpu time            0.37 seconds
+      
+
+166        	class gender timezone;
+167        	var user_rating;
+168        	histogram user_rating;
+169        run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.09 seconds
+      cpu time            0.09 seconds
+      
+
+170        /* comparison by time zones (cut offs at 9/11 and 2008 recession) */
+171        proc means data=c.ccp n mean median min max std;
+172        	class timezone;
+173        	var user_rating;
+174        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+175
+176        /* ASSUMPTIONS */
+177
+178        * 1) assume independence for data points;
+179        * 2) Insignificant evidence for difference in variance;
+180        * 3) TZ 2 is more normal than the TZ 0 and 1.
+181        	TZ 0 and 1 have slight negative skew;
+182
+183        *timezone;
+184        proc means data=c.ccp n mean median min max std;
+185        	class timezone;
+186        	var user_rating;
+187        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+188
+189        proc glm data=c.ccp;
+190        	class timezone;
+191        	model user_rating = timezone;
+192        	means timezone / hovtest = levene;
+193        	lsmeans timezone / pdiff=all adjust=tukey;
+194        run;
+195
+196        proc univariate data=c.ccp;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.20 seconds
+      cpu time            0.20 seconds
+      
+
+197        	class timezone;
+198        	var user_rating;
+199        	histogram user_rating;
+200        run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+201
+202        /* try NPAR1WAY */
+203        *gender;
+204        proc npar1way data=c.ccp;
+205        	class gender;
+206        	var user_rating;
+207        	output out=test anova median;
+208        run;
+NOTE: PROCEDURE NPAR1WAY used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.00 seconds
+      
+
+209
+210        *time period;
+211        proc npar1way data=c.ccp;
+212        	class timezone;
+213        	var user_rating;
+214        	output out=test anova median;
+215        run;
+NOTE: PROCEDURE NPAR1WAY used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+216
+217
+218        /* by season
+219        proc means data=c.ccp n mean median min max std;
+220        	class season;
+221        	var user_rating;
+222        run;
+223
+224        proc glm data=c.ccp;
+225        	class season;
+226        	model user_rating = season;
+227        run;
+228
+229        /* comparing ratings to vote numbers
+230        proc reg data=c.ccp;
+231        	where user_votes < 100;
+232        	model user_rating = user_votes;
+233        run;
+234        quit;
+235
+236        /*seeing what the deal is with timeseries and comedy (lots of missing dates)
+237        proc sort data=c.ccp;
+238        	by original_air_date;
+239        run;
+240        proc timeseries data=c.ccp plots=(series) seasonality=2;
+241        	id original_air_date interval=year accumulate=average;
+242        	var user_rating;
+243        run;
+244        */
+245
+246        /* comparisons by year
+247        proc means data=c.ccp n mean median min max std;
+248        	class year;
+249        	var user_rating;
+250        run;
+251
+252        proc glm data=c.ccp;
+253        	class year;
+254        	model user_rating = year;
+255        run;
+256
+257        */

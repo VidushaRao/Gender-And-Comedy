@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_comedy_analysis",
+  "source_file": "ComedyAnalysis.sas",
+  "source_blob_sha": "942e1a62084cbac907c473f4ebef6cae141e9907",
+  "source_commit": "ec615f910769690bfac1de762405709ff7a17618",
+  "notes": "Gender and timezone comparison of Comedy Central Presents ratings; PROC IMPORT/EXPORT replaced by an inline 88-row sample of ccp_updated.csv (all F rows, every 5th M row); analysis steps unchanged; libname redirected to current dir."
+}
